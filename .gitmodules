@@ -1,0 +1,3 @@
+[submodule "lec06"]
+	path = lec06
+	url = https://github.com/khangxvo/lec06_Boolean.git
